@@ -1,0 +1,31 @@
+Esse projeto nasceu da ideia de automatizar a geração e a análise de dados financeiros fictícios para treinar relatórios, aprender mais sobre automação e economizar tempo com tarefas que geralmente são bem repetitivas.
+
+A proposta foi criar dois scripts simples em Python:
+
+O primeiro gera dados fictícios de receitas e despesas de forma aleatória e organizada;
+
+O segundo processa esses dados e cria relatórios automáticos em Excel, prontos para análise.
+
+Com isso, dá para simular cenários, analisar indicadores e até conectar os arquivos ao Power BI para criar dashboards interativos.
+
+Na prática, essa ideia surgiu porque já tive que lidar com situações bem parecidas no dia a dia. Por exemplo:
+
+Caso 1 – Relatórios manuais demorados
+Antes, a equipe passava 3 horas por semana montando relatórios de vendas manualmente no Excel. Eu criei uma macro em VBA que consolidava dados, aplicava filtros e gerava PDFs automáticos. Resultado: de 3 horas para 10 minutos e quase sem erros.
+
+Caso 2 – Dificuldade para acompanhar indicadores
+A diretoria só tinha relatórios estáticos para acompanhar vendas e aluguéis. Usei Power BI e Power Query para criar um dashboard dinâmico e online, com dados sempre atualizados. Isso reduziu o tempo de análise em 80% e melhorou muito a tomada de decisão.
+
+Caso 3 – Processos repetitivos de cadastro
+O setor administrativo perdia 4 horas cadastrando imóveis manualmente em vários sistemas. Criei um script em Python que fazia isso em 15 minutos e ainda padronizava os dados para evitar erros.
+
+Com essas experiências, ficou claro como automatizar processos traz economia de tempo, padronização e mais confiabilidade para as informações. Esse projeto é mais um passo nessa linha, mostrando como é possível ir de dados brutos a relatórios organizados e interativos de forma rápida e sem complicação.
+
+
+Teve outros casos que utilizei o python para automações, mas como podem ver no projeto, usei ele para fazer uma analise de uma planilha. Ele se torna muito útil quando se trata de planilhas com enorme quantidade de dados.
+
+Na planilha controle financeiro.xlsm (Com macros), coloquei em prática o uso de macro para gerar algumas coisas simples, como gráficos baseado nos dados obtidos, e uma leve formatação para ficar melhor visualmente. Na prática seria muito melhor o uso do Power BI, mas também usei o excel para criar esses gráficos para demonstrar um pouco do VBA.
+
+Apesar de não ter nesse projeto, já usei VBA para desenvolver uma userform para lançamentos de despesas e entradas de uma empresa, assim, além de facilitar o lançamento, possui uma interface mais fácil de compreender, para até que leigos em excel conseguiriam usar.
+
+Fico a disposição para explicação detalhada de cada arquivo e se necessário apresentar eles e explicar seu desenvolvimento.
